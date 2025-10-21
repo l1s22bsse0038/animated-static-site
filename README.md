@@ -55,3 +55,5 @@ animated-static-site
 
 ## License
 This project is licensed under the MIT License.
+## New Section 
+THis poject how to build and run
